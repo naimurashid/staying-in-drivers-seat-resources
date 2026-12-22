@@ -9,6 +9,11 @@ DOI: [10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)
 
 > Field experiment with ~1,000 high-school math students. Students using vanilla GPT performed better in practice but **17% worse than no-AI controls when access was removed.** A tutor-prompted version of GPT eliminated this harm. Design matters more than the tool.
 
+**Shen, J. H., & Tamkin, A. (2026).** *How AI Impacts Skill Formation.* Preprint, version 3.
+[arXiv:2601.20245](https://arxiv.org/abs/2601.20245)
+
+> Randomized experiment with 52 software developers learning an unfamiliar programming library. Those assigned to AI assistance scored **about 15 percentage points lower on a later quiz taken without AI** and were not detectably faster.
+
 **Spracklen, J., Wijewickrama, R., Sakib, A. H. M. N., Maiti, A., Viswanath, B., & Jadliwala, M. (2025).** *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security Symposium 2025.
 [arXiv:2406.10279](https://arxiv.org/abs/2406.10279)
 
